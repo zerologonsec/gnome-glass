@@ -1,5 +1,5 @@
 {
-  "uuid": "bruma-window-recovery@nilpg",
+  "uuid": "bruma-window-recovery@zerologonsec",
   "name": "Bruma · Recuperación de ventanas",
   "description": "Al desconectar un monitor, recupera las ventanas que quedan fuera o demasiado grandes para la pantalla restante.",
   "shell-version": ["51"],

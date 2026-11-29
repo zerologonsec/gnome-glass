@@ -3,6 +3,18 @@
 Escritorio GNOME con aspecto parecido a macOS, basado en la extensión [Liquid Glass](https://github.com/ryohsuke1231/liquid-glass).
 Probado en CachyOS con GNOME Shell 51 (Wayland).
 
+## Capturas
+
+![Escritorio](assets/escritorio.png)
+
+| Calendario | Menú de aplicaciones |
+|---|---|
+| ![Calendario](assets/calendario.gif) | ![Menú de aplicaciones](assets/menu-apps.gif) |
+
+| Clic derecho | Alt+Tab |
+|---|---|
+| ![Clic derecho](assets/clic-derecho.gif) | ![Alt+Tab](assets/alt-tab.gif) |
+
 ## Qué incluye
 
 - **Liquid Glass**, con cambios propios: cristal en los menús del clic derecho (escritorio y barra de título) y en Alt+Tab,
