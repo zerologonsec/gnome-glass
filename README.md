@@ -30,7 +30,7 @@ Probado en CachyOS con GNOME Shell 51 (Wayland).
 ## Instalar
 
 ```bash
-git clone <este repositorio> ~/Proyectos/GNOME-Glass
+git clone https://github.com/zerologonsec/gnome-glass.git ~/Proyectos/GNOME-Glass
 cd ~/Proyectos/GNOME-Glass
 ./install.sh --dry-run   # muestra lo que haría
 ./install.sh
