@@ -11,9 +11,9 @@ Probado en CachyOS con GNOME Shell 51 (Wayland).
 |---|---|
 | ![Calendario](assets/calendario.gif) | ![Menú de aplicaciones](assets/menu-apps.gif) |
 
-| Clic derecho | Alt+Tab |
+| Ajustes rápidos | Clic derecho |
 |---|---|
-| ![Clic derecho](assets/clic-derecho.gif) | ![Alt+Tab](assets/alt-tab.gif) |
+| ![Ajustes rápidos](assets/ajustes-rapidos.gif) | ![Clic derecho](assets/clic-derecho.gif) |
 
 ## Qué incluye
 
