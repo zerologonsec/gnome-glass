@@ -1,4 +1,4 @@
-# Dotfiles GNOME
+# GNOME Glass
 
 Escritorio GNOME con aspecto parecido a macOS, basado en la extensión [Liquid Glass](https://github.com/ryohsuke1231/liquid-glass).
 Probado en CachyOS con GNOME Shell 51 (Wayland).
@@ -20,9 +20,9 @@ Probado en CachyOS con GNOME Shell 51 (Wayland).
 - **Liquid Glass**, con cambios propios: cristal en los menús del clic derecho (escritorio y barra de título) y en Alt+Tab,
   con la animación de gota; el texto de «Mostrar aplicaciones» ya no queda borroso; el dock no muestra nombres.
 - **Menú de aplicaciones** con categorías y el logo de Arch en la barra (extensión `apps-menu` modificada).
-- **Bruma · Menús**: calendario centrado, menú de apagado con Super+Escape, y los estilos de la barra translúcida,
+- **GNOME Glass · Menús**: calendario centrado, menú de apagado con Super+Escape, y los estilos de la barra translúcida,
   las notificaciones del calendario y el dock transparente.
-- **Bruma · Recuperación de ventanas**: recoloca las ventanas al desconectar un monitor.
+- **GNOME Glass · Recuperación de ventanas**: recoloca las ventanas al desconectar un monitor.
 - Extensiones de extensions.gnome.org (lista en `extensions.txt`): Dash to Dock, Blur my Shell, Just Perfection,
   Magic Lamp y Rounded Window Corners Reborn.
 - Ajustes de todo lo anterior (`dconf/`), tema adw-gtk3-dark, iconos WhiteSur-dark, cursor Bibata Modern Ice y fuente Inter.
@@ -30,8 +30,8 @@ Probado en CachyOS con GNOME Shell 51 (Wayland).
 ## Instalar
 
 ```bash
-git clone <este repositorio> ~/Proyectos/Dotfiles-GNOME
-cd ~/Proyectos/Dotfiles-GNOME
+git clone <este repositorio> ~/Proyectos/GNOME-Glass
+cd ~/Proyectos/GNOME-Glass
 ./install.sh --dry-run   # muestra lo que haría
 ./install.sh
 ```

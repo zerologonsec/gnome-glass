@@ -15,27 +15,27 @@
 }
 
 /* Category menu and Arch launcher. */
-/* Bruma applications menu: category navigation and app library. */
-.bruma-applications-menu { padding: 4px; }
-.bruma-applications-header { padding: 12px 16px 16px; spacing: 5px; }
-.bruma-applications-title { font-size: 18pt; font-weight: bold; color: #eef0f3; }
-.bruma-applications-subtitle { font-size: 10pt; color: #a6abb3; }
-.bruma-applications-layout { spacing: 12px; }
-.bruma-categories-panel { background-color: #292c31; border-radius: 18px; padding: 8px; }
-.bruma-categories-scroll { min-width: 190px; }
-.bruma-categories-list { spacing: 4px; }
-.bruma-category-row { padding: 10px 12px; border-radius: 14px; spacing: 10px; color: #eef0f3; }
-.bruma-category-row:hover, .bruma-category-row:active { background-color: rgba(198,203,210,0.15); }
-.bruma-category-row:checked { color: #e0e3e8; background-color: rgba(198,203,210,0.26); border-radius: 14px !important; }
-.bruma-category-icon { icon-size: 20px; color: #e0e3e8; }
-.bruma-category-count { font-size: 9pt; color: #a6abb3; background-color: rgba(16,18,21,0.45); border-radius: 8px; padding: 2px 6px; }
+/* GNOME Glass applications menu: category navigation and app library. */
+.glass-applications-menu { padding: 4px; }
+.glass-applications-header { padding: 12px 16px 16px; spacing: 5px; }
+.glass-applications-title { font-size: 18pt; font-weight: bold; color: #eef0f3; }
+.glass-applications-subtitle { font-size: 10pt; color: #a6abb3; }
+.glass-applications-layout { spacing: 12px; }
+.glass-categories-panel { background-color: #292c31; border-radius: 18px; padding: 8px; }
+.glass-categories-scroll { min-width: 190px; }
+.glass-categories-list { spacing: 4px; }
+.glass-category-row { padding: 10px 12px; border-radius: 14px; spacing: 10px; color: #eef0f3; }
+.glass-category-row:hover, .glass-category-row:active { background-color: rgba(198,203,210,0.15); }
+.glass-category-row:checked { color: #e0e3e8; background-color: rgba(198,203,210,0.26); border-radius: 14px !important; }
+.glass-category-icon { icon-size: 20px; color: #e0e3e8; }
+.glass-category-count { font-size: 9pt; color: #a6abb3; background-color: rgba(16,18,21,0.45); border-radius: 8px; padding: 2px 6px; }
 .popup-menu-content .apps-menu { width: 28em; padding: 4px 8px; }
 .apps-menu .popup-menu-item { padding: 12px 14px; spacing: 14px; border-radius: 14px; }
 .apps-menu .popup-menu-item:hover, .apps-menu .popup-menu-item:active { background-color: rgba(198,203,210,0.15); }
-.bruma-application-row { min-height: 40px; }
-.bruma-application-name { font-size: 11pt; color: #eef0f3; }
-.bruma-all-apps { margin: 12px 8px 4px; padding: 12px 16px; border-radius: 14px; background-color: rgba(198,203,210,0.15); color: #e0e3e8; spacing: 12px; }
-.bruma-all-apps:hover, .bruma-all-apps:active { background-color: rgba(198,203,210,0.26); }
+.glass-application-row { min-height: 40px; }
+.glass-application-name { font-size: 11pt; color: #eef0f3; }
+.glass-all-apps { margin: 12px 8px 4px; padding: 12px 16px; border-radius: 14px; background-color: rgba(198,203,210,0.15); color: #e0e3e8; spacing: 12px; }
+.glass-all-apps:hover, .glass-all-apps:active { background-color: rgba(198,203,210,0.26); }
 
 
 /* Arch logo in place of the hidden label, against the screen's left edge. */

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
-  <schema id="org.gnome.shell.extensions.bruma-menus" path="/org/gnome/shell/extensions/bruma-menus/">
+  <schema id="org.gnome.shell.extensions.gnome-glass-menus" path="/org/gnome/shell/extensions/gnome-glass-menus/">
     <key name="open-power-menu" type="as">
       <default>['&lt;Super&gt;Escape']</default>
       <summary>Open GNOME's power menu</summary>

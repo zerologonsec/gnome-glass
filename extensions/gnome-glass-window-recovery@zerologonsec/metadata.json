@@ -1,6 +1,6 @@
 {
-  "uuid": "bruma-window-recovery@zerologonsec",
-  "name": "Bruma · Recuperación de ventanas",
+  "uuid": "gnome-glass-window-recovery@zerologonsec",
+  "name": "GNOME Glass · Recuperación de ventanas",
   "description": "Al desconectar un monitor, recupera las ventanas que quedan fuera o demasiado grandes para la pantalla restante.",
   "shell-version": ["51"],
   "version": 1

@@ -1,0 +1,8 @@
+{
+  "uuid": "gnome-glass-menus@zerologonsec",
+  "name": "GNOME Glass · Menús",
+  "description": "Centra el calendario y abre el menú de energía con Super + Escape.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.gnome-glass-menus",
+  "version": 4
+}

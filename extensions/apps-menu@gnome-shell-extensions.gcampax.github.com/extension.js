@@ -38,7 +38,7 @@ class ApplicationMenuItem extends PopupMenu.PopupBaseMenuItem {
 
     constructor(button, app) {
         super();
-        this.add_style_class_name('bruma-application-row');
+        this.add_style_class_name('glass-application-row');
         this._app = app;
         this._button = button;
 
@@ -47,7 +47,7 @@ class ApplicationMenuItem extends PopupMenu.PopupBaseMenuItem {
         this.add_child(this._icon);
 
         const appLabel = new St.Label({
-            style_class: 'bruma-application-name',
+            style_class: 'glass-application-name',
             text: app.get_name(),
             y_expand: true,
             y_align: Clutter.ActorAlign.CENTER,
@@ -104,7 +104,7 @@ class CategoryMenuItem extends PopupMenu.PopupBaseMenuItem {
 
     constructor(button, category) {
         super();
-        this.add_style_class_name('bruma-category-row');
+        this.add_style_class_name('glass-category-row');
         this._category = category;
         this._button = button;
 
@@ -121,14 +121,14 @@ class CategoryMenuItem extends PopupMenu.PopupBaseMenuItem {
             gicon: this._category?.get_icon() ??
                 new Gio.ThemedIcon({name: 'starred-symbolic'}),
             icon_size: 20,
-            style_class: 'bruma-category-icon',
+            style_class: 'glass-category-icon',
         });
         this.add_child(categoryIcon);
         const label = new St.Label({
             text: name,
             x_expand: true,
             y_align: Clutter.ActorAlign.CENTER,
-            style_class: 'bruma-category-name',
+            style_class: 'glass-category-name',
         });
         this.add_child(label);
         this.actor.label_actor = label;
@@ -138,7 +138,7 @@ class CategoryMenuItem extends PopupMenu.PopupBaseMenuItem {
         this.add_child(new St.Label({
             text: String(count),
             y_align: Clutter.ActorAlign.CENTER,
-            style_class: 'bruma-category-count',
+            style_class: 'glass-category-count',
         }));
         if (!this._category)
             this.add_style_pseudo_class('checked');
@@ -559,23 +559,23 @@ class ApplicationsButton extends PanelMenu.Button {
     _createLayout() {
         const section = new PopupMenu.PopupMenuSection();
         this.menu.addMenuItem(section);
-        this.menu.box.add_style_class_name('bruma-applications-menu');
+        this.menu.box.add_style_class_name('glass-applications-menu');
         const header = new St.BoxLayout({
             orientation: Clutter.Orientation.VERTICAL,
-            style_class: 'bruma-applications-header',
+            style_class: 'glass-applications-header',
         });
         header.add_child(new St.Label({
             text: 'Aplicaciones',
-            style_class: 'bruma-applications-title',
+            style_class: 'glass-applications-title',
         }));
-        this._brumaSectionTitle = new St.Label({
+        this._glassSectionTitle = new St.Label({
             text: _('Favorites'),
-            style_class: 'bruma-applications-subtitle',
+            style_class: 'glass-applications-subtitle',
         });
-        header.add_child(this._brumaSectionTitle);
+        header.add_child(this._glassSectionTitle);
         section.actor.add_child(header);
         this.mainBox = new St.BoxLayout({layoutManager: new MainLayout()});
-        this.mainBox.add_style_class_name('bruma-applications-layout');
+        this.mainBox.add_style_class_name('glass-applications-layout');
         this.leftBox = new St.BoxLayout({
             orientation: Clutter.Orientation.VERTICAL,
         });
@@ -584,7 +584,7 @@ class ApplicationsButton extends PanelMenu.Button {
             x_expand: true,
         });
         this.categoriesScrollBox = new St.ScrollView({
-            style_class: 'vfade bruma-categories-scroll',
+            style_class: 'vfade glass-categories-scroll',
         });
         this.leftBox.add_child(this.categoriesScrollBox);
 
@@ -595,15 +595,15 @@ class ApplicationsButton extends PanelMenu.Button {
         this.categoriesBox = new St.BoxLayout({
             orientation: Clutter.Orientation.VERTICAL,
         });
-        this.categoriesBox.add_style_class_name('bruma-categories-list');
-        this.leftBox.add_style_class_name('bruma-categories-panel');
+        this.categoriesBox.add_style_class_name('glass-categories-list');
+        this.leftBox.add_style_class_name('glass-categories-panel');
         this.categoriesScrollBox.set_child(this.categoriesBox);
 
         this.mainBox.add_child(this.leftBox);
         this.mainBox.add_child(this.applicationsScrollBox);
         section.actor.add_child(this.mainBox);
         const allApps = new PopupMenu.PopupMenuItem('Todas las aplicaciones');
-        allApps.add_style_class_name('bruma-all-apps');
+        allApps.add_style_class_name('glass-all-apps');
         allApps.insert_child_at_index(new St.Icon({
             icon_name: 'view-app-grid-symbolic',
             icon_size: 20,
@@ -649,7 +649,7 @@ class ApplicationsButton extends PanelMenu.Button {
     }
 
     selectCategory(dir) {
-        this._brumaSectionTitle.text = dir ? dir.get_name() : _('Favorites');
+        this._glassSectionTitle.text = dir ? dir.get_name() : _('Favorites');
         for (const row of this.categoriesBox.get_children()) {
             if (row._category === dir)
                 row.add_style_pseudo_class('checked');

@@ -7,7 +7,7 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 
 const POWER_KEYBINDING = 'open-power-menu';
 
-export default class BrumaCenterCalendar extends Extension {
+export default class GnomeGlassMenus extends Extension {
     enable() {
         this._settings = this.getSettings();
         this._idleId = 0;
@@ -64,7 +64,7 @@ export default class BrumaCenterCalendar extends Extension {
         const powerMenu = system?._systemItem?.menu ??
             system?.quickSettingsItems?.find(item => item.menu)?.menu;
         if (!quickSettings?.menu || !powerMenu) {
-            console.warn('Bruma: GNOME power menu is unavailable');
+            console.warn('GNOME Glass: GNOME power menu is unavailable');
             return;
         }
 

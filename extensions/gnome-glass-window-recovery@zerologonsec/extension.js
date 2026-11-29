@@ -13,7 +13,7 @@ const WINDOW_TYPES = new Set([
     Meta.WindowType.UTILITY,
 ]);
 
-export default class BrumaWindowRecovery extends Extension {
+export default class GnomeGlassWindowRecovery extends Extension {
     enable() {
         this._monitorCount = Main.layoutManager.monitors.length;
         this._sources = new Set();
@@ -70,7 +70,7 @@ export default class BrumaWindowRecovery extends Extension {
                 else
                     window.move_frame(true, target.x, target.y);
             } catch (error) {
-                console.warn(`Bruma: could not recover a window: ${error}`);
+                console.warn(`GNOME Glass: could not recover a window: ${error}`);
             }
         }
     }
