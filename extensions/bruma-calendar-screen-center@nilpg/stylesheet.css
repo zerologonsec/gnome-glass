@@ -1,0 +1,29 @@
+/* Calendar notifications as tinted glass over the menu's glass, with room from its rounded edge. */
+.liquid-glass-menu-root .message-list:ltr { margin-left: 10px; }
+.liquid-glass-menu-root .message-list:rtl { margin-right: 10px; }
+.liquid-glass-menu-root .message-view .message { background-color: rgba(20,22,25,0.42) !important; border: 1px solid rgba(255,255,255,0.12) !important; }
+.liquid-glass-menu-root .message-view .message:hover, .liquid-glass-menu-root .message-view .message:focus { background-color: rgba(20,22,25,0.55) !important; }
+
+/* Let the dock's glass show through. */
+#dashtodockContainer #dash .dash-background { background-color: transparent; border: none; box-shadow: none; }
+
+/* Top bar: translucent and full width. */
+#panel { height: 32px; background-color: rgba(27,29,33,0.16); color: #eef0f3; font-family: "Inter Variable", "Adwaita Sans"; font-size: 10pt; font-weight: 600; box-shadow: none; }
+#panel .panel-button { border-radius: 14px; border-width: 0px; padding-top: 0px; padding-bottom: 0px; background-color: transparent; color: #eef0f3; -natural-hpadding: 8px; -minimum-hpadding: 6px; transition-duration: 160ms; box-shadow: inset 0 0 0 100px transparent; }
+#panel .panel-button:hover, #panel .panel-button:focus { background-color: transparent; color: #eef0f3; box-shadow: inset 0 0 0 100px rgba(198,203,210,0.15); }
+#panel .panel-button:active, #panel .panel-button:checked { background-color: transparent; color: #e0e3e8; box-shadow: inset 0 0 0 100px rgba(198,203,210,0.26); }
+#panel .panel-button:checked:hover { box-shadow: inset 0 0 0 100px rgba(198,203,210,0.32); }
+#panel .clock-display .clock { border-radius: 14px; border: 3px solid transparent; background-color: transparent; color: #eef0f3; }
+#panel .clock-display:hover .clock, #panel .clock-display:focus .clock { box-shadow: inset 0 0 0 100px rgba(198,203,210,0.15); }
+#panel .clock-display:active .clock, #panel .clock-display:checked .clock { color: #e0e3e8; box-shadow: inset 0 0 0 100px rgba(198,203,210,0.26); }
+#panel StIcon { icon-size: 18px; }
+#panel #panelActivities .workspace-dot { background-color: #eef0f3; }
+#panel .panel-status-indicators-box { padding: 0px; margin: 0px; }
+#panel .panel-button .panel-status-indicators-box .system-status-icon {
+ icon-size: 16px;
+ padding: 0px;
+ margin: 0px 4px;
+ min-width: 16px;
+ min-height: 16px;
+}
+#panel .panel-button .panel-status-indicators-box { spacing: 4px; }

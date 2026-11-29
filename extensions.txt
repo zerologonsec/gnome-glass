@@ -1,0 +1,6 @@
+# Extensiones de extensions.gnome.org que install.sh descarga para la versión de GNOME instalada.
+dash-to-dock@micxgx.gmail.com
+blur-my-shell@aunetx
+just-perfection-desktop@just-perfection
+compiz-alike-magic-lamp-effect@hermes83.github.com
+rounded-window-corners@fxgn
